@@ -1,8 +1,50 @@
 # Changelog
 
-Histórico completo de versões do Ophiuchus, movido do README original sem alterações de conteúdo. Para visão geral e instruções de uso, veja o [README](README.md).
+Histórico de versões do Ophiuchus. Para instalação e instruções de uso, veja o [README](README.md).
 
 ---
+
+## 2.15.1 — chat, imagens e recuperação
+
+- Roteamento por intenção para respostas locais, IA direta e equipe. Pedidos ambíguos podem solicitar esclarecimento. A ajuda integrada responde a dúvidas sobre o Ophiuchus.
+- Histórico local com busca por título, filtro por projeto, retomada de conversas e exclusão.
+- Análise de imagens com Gemini e geração com Gemini, OpenAI ou OpenRouter. O fluxo assistido refina o pedido com o modelo do Desenvolvedor e preserva o original.
+- Modos de projeto Automático, Equipe completa, Analisar e Edição direta, com verificação dos modelos necessários antes da execução.
+- Melhorias no reconhecimento de pedidos de imagem e na retomada de falhas.
+
+## 2.15 — sequência de execução
+
+- Sequência de modelos orientada pelas preferências salvas da execução e apresentação compartilhada do andamento.
+
+## 2.14 — área de trabalho
+
+- Arquivos, Histórico e Testes reunidos na área de trabalho. Novo chat e Inspector contextual no modo Engenharia.
+
+## 2.13 — aparência
+
+- Configurações redesenhadas, paletas lavanda e temas unificados entre os fluxos da interface.
+
+## 2.12 — testes de navegador
+
+- Chromium isolado no Docker para projetos HTML e Canvas, com roteiro opcional em `ophiuchus.browser-tests.json`.
+- Registro explícito de conclusão sem testes aprovados e distinção entre revisão, testes e aplicação.
+
+## 2.11 — Desktop Windows
+
+- Beta portátil com Electron, backend próprio, migração inicial de dados locais e atalho no Windows.
+- Retomada de etapas salvas com troca de modelo registrada.
+
+## 2.10 — contratos entre provedores
+
+- Repasses estruturados e validados localmente, escolha de formato por capacidade e cache explícito opcional.
+
+## 2.9 — leitura e contexto
+
+- Temas com foco em legibilidade, ajustes de aparência e seleção mais enxuta de contexto do projeto.
+
+## 2.8 — inspeção e retomada
+
+- Inspeção de etapas, retomada de falhas recuperáveis e limites para preservar a continuidade de respostas truncadas.
 
 ## Atualização 2.7.0 — equipe no projeto e Ophiuchus Studio
 
